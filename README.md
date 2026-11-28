@@ -373,6 +373,7 @@
 | [0745-prefix-and-suffix-search](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0745-prefix-and-suffix-search) |
 | [0748-shortest-completing-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0748-shortest-completing-word) |
 | [0752-open-the-lock](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0752-open-the-lock) |
+| [0756-pyramid-transition-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0756-pyramid-transition-matrix) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -587,6 +588,7 @@
 | [0748-shortest-completing-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0748-shortest-completing-word) |
 | [0752-open-the-lock](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0752-open-the-lock) |
 | [0753-cracking-the-safe](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0753-cracking-the-safe) |
+| [0756-pyramid-transition-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0756-pyramid-transition-matrix) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -897,6 +899,7 @@
 | [0672-bulb-switcher-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0693-binary-number-with-alternating-bits) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0756-pyramid-transition-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0756-pyramid-transition-matrix) |
 ## Math
 |  |
 | ------- |
@@ -1758,6 +1761,7 @@
 | [0638-shopping-offers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0638-shopping-offers) |
 | [0679-24-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0679-24-game) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0756-pyramid-transition-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0756-pyramid-transition-matrix) |
 ## Doubly-Linked List
 |  |
 | ------- |
