@@ -905,6 +905,7 @@
 | [0693-binary-number-with-alternating-bits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0693-binary-number-with-alternating-bits) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0756-pyramid-transition-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0756-pyramid-transition-matrix) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Math
 |  |
 | ------- |
@@ -1012,6 +1013,7 @@
 | [0728-self-dividing-numbers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0728-self-dividing-numbers) |
 | [0738-monotone-increasing-digits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0738-monotone-increasing-digits) |
 | [0754-reach-a-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0754-reach-a-number) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -2042,6 +2044,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0204-count-primes) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 ## Sieve Theory
 |  |
 | ------- |
