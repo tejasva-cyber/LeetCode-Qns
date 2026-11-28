@@ -443,6 +443,7 @@
 | [0726-number-of-atoms](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0726-number-of-atoms) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0757-set-intersection-size-at-least-two](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0757-set-intersection-size-at-least-two) |
+| [0761-special-binary-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0761-special-binary-string) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## String
@@ -591,6 +592,7 @@
 | [0752-open-the-lock](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0752-open-the-lock) |
 | [0753-cracking-the-safe](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0753-cracking-the-safe) |
 | [0756-pyramid-transition-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0756-pyramid-transition-matrix) |
+| [0761-special-binary-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0761-special-binary-string) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -843,6 +845,7 @@
 | [0493-reverse-pairs](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0493-reverse-pairs) |
 | [0558-logical-or-of-two-binary-grids-represented-as-quad-trees](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0558-logical-or-of-two-binary-grids-represented-as-quad-trees) |
 | [0654-maximum-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0654-maximum-binary-tree) |
+| [0761-special-binary-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0761-special-binary-string) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Counting
 |  |
