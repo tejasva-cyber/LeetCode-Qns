@@ -262,6 +262,7 @@
 | [0749-contain-virus](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0749-contain-virus) |
 | [0752-open-the-lock](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0752-open-the-lock) |
 | [0757-set-intersection-size-at-least-two](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0757-set-intersection-size-at-least-two) |
+| [0764-largest-plus-sign](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0764-largest-plus-sign) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -764,6 +765,7 @@
 | [0740-delete-and-earn](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0740-delete-and-earn) |
 | [0741-cherry-pickup](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0741-cherry-pickup) |
 | [0746-min-cost-climbing-stairs](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0746-min-cost-climbing-stairs) |
+| [0764-largest-plus-sign](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0764-largest-plus-sign) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
