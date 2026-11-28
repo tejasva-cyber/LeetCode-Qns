@@ -1401,6 +1401,7 @@
 | [0743-network-delay-time](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0743-network-delay-time) |
 | [0749-contain-virus](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0749-contain-virus) |
 | [0753-cracking-the-safe](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0753-cracking-the-safe) |
+| [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Binary Search Tree
 |  |
@@ -1547,6 +1548,7 @@
 | [0743-network-delay-time](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0743-network-delay-time) |
 | [0749-contain-virus](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0749-contain-virus) |
 | [0752-open-the-lock](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0752-open-the-lock) |
+| [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Graph Theory
@@ -1564,6 +1566,7 @@
 | [0685-redundant-connection-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0685-redundant-connection-ii) |
 | [0743-network-delay-time](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0743-network-delay-time) |
 | [0753-cracking-the-safe](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0753-cracking-the-safe) |
+| [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Topological Sort
 |  |
@@ -1590,6 +1593,7 @@
 | [0685-redundant-connection-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0685-redundant-connection-ii) |
 | [0695-max-area-of-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0721-accounts-merge) |
+| [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
 ## Matrix
 |  |
 | ------- |
@@ -1676,6 +1680,7 @@
 | [0738-monotone-increasing-digits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0738-monotone-increasing-digits) |
 | [0757-set-intersection-size-at-least-two](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0757-set-intersection-size-at-least-two) |
 | [0763-partition-labels](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0763-partition-labels) |
+| [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
 ## Monotonic Stack
 |  |
 | ------- |
