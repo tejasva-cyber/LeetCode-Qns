@@ -382,6 +382,7 @@
 | [0763-partition-labels](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0767-reorganize-string) |
 | [0770-basic-calculator-iv](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0770-basic-calculator-iv) |
+| [0771-jewels-and-stones](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0771-jewels-and-stones) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -606,6 +607,7 @@
 | [0763-partition-labels](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0767-reorganize-string) |
 | [0770-basic-calculator-iv](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0770-basic-calculator-iv) |
+| [0771-jewels-and-stones](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0771-jewels-and-stones) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
