@@ -263,6 +263,7 @@
 | [0752-open-the-lock](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0752-open-the-lock) |
 | [0757-set-intersection-size-at-least-two](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0757-set-intersection-size-at-least-two) |
 | [0764-largest-plus-sign](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0764-largest-plus-sign) |
+| [0766-toeplitz-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0766-toeplitz-matrix) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -1630,6 +1631,7 @@
 | [0733-flood-fill](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0741-cherry-pickup) |
 | [0749-contain-virus](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0749-contain-virus) |
+| [0766-toeplitz-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0766-toeplitz-matrix) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Quicksort
 |  |
