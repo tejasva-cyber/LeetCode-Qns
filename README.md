@@ -1045,6 +1045,7 @@
 | [0770-basic-calculator-iv](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0770-basic-calculator-iv) |
 | [0775-global-and-local-inversions](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0775-global-and-local-inversions) |
 | [0779-k-th-symbol-in-grammar](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0779-k-th-symbol-in-grammar) |
+| [0780-reaching-points](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0780-reaching-points) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -2018,12 +2019,14 @@
 | [0149-max-points-on-a-line](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0149-max-points-on-a-line) |
 | [0365-water-and-jug-problem](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0365-water-and-jug-problem) |
 | [0592-fraction-addition-and-subtraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0592-fraction-addition-and-subtraction) |
+| [0780-reaching-points](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0780-reaching-points) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0149-max-points-on-a-line) |
 | [0365-water-and-jug-problem](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0365-water-and-jug-problem) |
 | [0592-fraction-addition-and-subtraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0592-fraction-addition-and-subtraction) |
+| [0780-reaching-points](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0780-reaching-points) |
 ## Radix Sort
 |  |
 | ------- |
