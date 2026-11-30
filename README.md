@@ -267,6 +267,7 @@
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0769-max-chunks-to-make-sorted) |
 | [0773-sliding-puzzle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0773-sliding-puzzle) |
+| [0775-global-and-local-inversions](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0775-global-and-local-inversions) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -1038,6 +1039,7 @@
 | [0754-reach-a-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0754-reach-a-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0770-basic-calculator-iv](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0770-basic-calculator-iv) |
+| [0775-global-and-local-inversions](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0775-global-and-local-inversions) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
