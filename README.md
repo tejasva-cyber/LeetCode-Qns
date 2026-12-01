@@ -271,6 +271,7 @@
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
 | [0781-rabbits-in-forest](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0781-rabbits-in-forest) |
 | [0782-transform-to-chessboard](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0782-transform-to-chessboard) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -461,6 +462,7 @@
 | [0767-reorganize-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0767-reorganize-string) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0769-max-chunks-to-make-sorted) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## String
@@ -681,6 +683,7 @@
 | [0719-find-k-th-smallest-pair-distance](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0763-partition-labels](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0763-partition-labels) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0777-swap-adjacent-in-lr-string) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1136,6 +1139,7 @@
 | [0743-network-delay-time](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0767-reorganize-string) |
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
@@ -1208,6 +1212,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0754-reach-a-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0754-reach-a-number) |
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
+| [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Linked List
 |  |
