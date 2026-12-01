@@ -1443,6 +1443,7 @@
 | [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Binary Search Tree
 |  |
@@ -1595,6 +1596,7 @@
 | [0773-sliding-puzzle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0773-sliding-puzzle) |
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Graph Theory
@@ -1613,6 +1615,7 @@
 | [0743-network-delay-time](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0743-network-delay-time) |
 | [0753-cracking-the-safe](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0753-cracking-the-safe) |
 | [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
+| [0785-is-graph-bipartite](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Topological Sort
 |  |
@@ -1641,6 +1644,7 @@
 | [0721-accounts-merge](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0721-accounts-merge) |
 | [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
+| [0785-is-graph-bipartite](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0785-is-graph-bipartite) |
 ## Matrix
 |  |
 | ------- |
@@ -2349,4 +2353,12 @@
 |  |
 | ------- |
 | [0773-sliding-puzzle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0773-sliding-puzzle) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
