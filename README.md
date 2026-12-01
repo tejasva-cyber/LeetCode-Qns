@@ -1354,6 +1354,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -1439,6 +1440,7 @@
 | [0753-cracking-the-safe](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0753-cracking-the-safe) |
 | [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Binary Search Tree
 |  |
@@ -1461,6 +1463,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Tree
 |  |
 | ------- |
@@ -1524,6 +1527,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -1588,6 +1592,7 @@
 | [0765-couples-holding-hands](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0765-couples-holding-hands) |
 | [0773-sliding-puzzle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0773-sliding-puzzle) |
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Graph Theory
