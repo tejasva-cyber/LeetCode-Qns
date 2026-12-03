@@ -628,6 +628,7 @@
 | [0784-letter-case-permutation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0784-letter-case-permutation) |
 | [0791-custom-sort-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0791-custom-sort-string) |
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
+| [0796-rotate-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0796-rotate-string) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -2034,6 +2035,7 @@
 | [0459-repeated-substring-pattern](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0459-repeated-substring-pattern) |
 | [0572-subtree-of-another-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0572-subtree-of-another-tree) |
 | [0686-repeated-string-match](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0686-repeated-string-match) |
+| [0796-rotate-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
