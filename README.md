@@ -391,6 +391,7 @@
 | [0770-basic-calculator-iv](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0770-basic-calculator-iv) |
 | [0771-jewels-and-stones](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0771-jewels-and-stones) |
 | [0781-rabbits-in-forest](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0781-rabbits-in-forest) |
+| [0791-custom-sort-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0791-custom-sort-string) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -464,6 +465,7 @@
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0769-max-chunks-to-make-sorted) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0791-custom-sort-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0791-custom-sort-string) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## String
@@ -619,6 +621,7 @@
 | [0771-jewels-and-stones](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0771-jewels-and-stones) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0784-letter-case-permutation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0784-letter-case-permutation) |
+| [0791-custom-sort-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0791-custom-sort-string) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
