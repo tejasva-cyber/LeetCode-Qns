@@ -276,6 +276,7 @@
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
 | [0794-valid-tic-tac-toe-state](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0794-valid-tic-tac-toe-state) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
+| [0798-smallest-rotation-with-highest-score](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0798-smallest-rotation-with-highest-score) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -1127,6 +1128,7 @@
 | [0724-find-pivot-index](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0724-find-pivot-index) |
 | [0731-my-calendar-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0732-my-calendar-iii) |
+| [0798-smallest-rotation-with-highest-score](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0798-smallest-rotation-with-highest-score) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
