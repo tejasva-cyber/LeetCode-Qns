@@ -792,6 +792,7 @@
 | [0764-largest-plus-sign](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0764-largest-plus-sign) |
 | [0773-sliding-puzzle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0773-sliding-puzzle) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0788-rotated-digits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0788-rotated-digits) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -1057,6 +1058,7 @@
 | [0780-reaching-points](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0780-reaching-points) |
 | [0781-rabbits-in-forest](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0781-rabbits-in-forest) |
 | [0782-transform-to-chessboard](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0782-transform-to-chessboard) |
+| [0788-rotated-digits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0788-rotated-digits) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
