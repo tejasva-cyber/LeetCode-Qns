@@ -274,6 +274,7 @@
 | [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0789-escape-the-ghosts](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0789-escape-the-ghosts) |
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
+| [0794-valid-tic-tac-toe-state](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0794-valid-tic-tac-toe-state) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -1706,6 +1707,7 @@
 | [0773-sliding-puzzle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0773-sliding-puzzle) |
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
 | [0782-transform-to-chessboard](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0782-transform-to-chessboard) |
+| [0794-valid-tic-tac-toe-state](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0794-valid-tic-tac-toe-state) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Quicksort
 |  |
