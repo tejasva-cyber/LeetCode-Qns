@@ -272,6 +272,7 @@
 | [0781-rabbits-in-forest](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0781-rabbits-in-forest) |
 | [0782-transform-to-chessboard](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0782-transform-to-chessboard) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
+| [0789-escape-the-ghosts](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0789-escape-the-ghosts) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -1059,6 +1060,7 @@
 | [0781-rabbits-in-forest](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0781-rabbits-in-forest) |
 | [0782-transform-to-chessboard](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0782-transform-to-chessboard) |
 | [0788-rotated-digits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0788-rotated-digits) |
+| [0789-escape-the-ghosts](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0789-escape-the-ghosts) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
