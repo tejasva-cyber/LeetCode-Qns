@@ -280,6 +280,7 @@
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0803-bricks-falling-when-hit](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0803-bricks-falling-when-hit) |
 | [0804-unique-morse-code-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0804-unique-morse-code-words) |
+| [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -401,6 +402,7 @@
 | [0791-custom-sort-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0791-custom-sort-string) |
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
 | [0804-unique-morse-code-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0804-unique-morse-code-words) |
+| [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -815,6 +817,7 @@
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
 | [0799-champagne-tower](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0799-champagne-tower) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
+| [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -966,6 +969,7 @@
 | [0779-k-th-symbol-in-grammar](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0779-k-th-symbol-in-grammar) |
 | [0782-transform-to-chessboard](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0782-transform-to-chessboard) |
 | [0784-letter-case-permutation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0784-letter-case-permutation) |
+| [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 ## Math
 |  |
 | ------- |
@@ -1083,6 +1087,7 @@
 | [0788-rotated-digits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0788-rotated-digits) |
 | [0789-escape-the-ghosts](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0789-escape-the-ghosts) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
+| [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -2360,6 +2365,7 @@
 | [0526-beautiful-arrangement](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0638-shopping-offers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 ## Rejection Sampling
 |  |
 | ------- |
@@ -2417,4 +2423,8 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0802-find-eventual-safe-states) |
+## Meet in the Middle
+|  |
+| ------- |
+| [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 <!---LeetCode Topics End-->
