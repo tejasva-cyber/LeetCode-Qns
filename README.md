@@ -277,6 +277,7 @@
 | [0794-valid-tic-tac-toe-state](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0794-valid-tic-tac-toe-state) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
 | [0798-smallest-rotation-with-highest-score](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0798-smallest-rotation-with-highest-score) |
+| [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -809,6 +810,7 @@
 | [0790-domino-and-tromino-tiling](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0790-domino-and-tromino-tiling) |
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
 | [0799-champagne-tower](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0799-champagne-tower) |
+| [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
