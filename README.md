@@ -281,6 +281,7 @@
 | [0803-bricks-falling-when-hit](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0803-bricks-falling-when-hit) |
 | [0804-unique-morse-code-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0804-unique-morse-code-words) |
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
+| [0806-number-of-lines-to-write-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0806-number-of-lines-to-write-string) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -637,6 +638,7 @@
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
 | [0796-rotate-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0804-unique-morse-code-words) |
+| [0806-number-of-lines-to-write-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0806-number-of-lines-to-write-string) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
