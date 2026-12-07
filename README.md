@@ -283,6 +283,7 @@
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0806-number-of-lines-to-write-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0806-number-of-lines-to-write-string) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0807-max-increase-to-keep-city-skyline) |
+| [0809-expressive-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0809-expressive-words) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -640,6 +641,7 @@
 | [0796-rotate-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0806-number-of-lines-to-write-string) |
+| [0809-expressive-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0809-expressive-words) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -707,6 +709,7 @@
 | [0777-swap-adjacent-in-lr-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0795-number-of-subarrays-with-bounded-maximum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0795-number-of-subarrays-with-bounded-maximum) |
+| [0809-expressive-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0809-expressive-words) |
 ## Dynamic Programming
 |  |
 | ------- |
