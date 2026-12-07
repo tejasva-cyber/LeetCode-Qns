@@ -282,6 +282,7 @@
 | [0804-unique-morse-code-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0804-unique-morse-code-words) |
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0806-number-of-lines-to-write-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0806-number-of-lines-to-write-string) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -1737,6 +1738,7 @@
 | [0782-transform-to-chessboard](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0782-transform-to-chessboard) |
 | [0794-valid-tic-tac-toe-state](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0794-valid-tic-tac-toe-state) |
 | [0803-bricks-falling-when-hit](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0803-bricks-falling-when-hit) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Quicksort
 |  |
@@ -1792,6 +1794,7 @@
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0769-max-chunks-to-make-sorted) |
 | [0781-rabbits-in-forest](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0781-rabbits-in-forest) |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0807-max-increase-to-keep-city-skyline) |
 ## Monotonic Stack
 |  |
 | ------- |
