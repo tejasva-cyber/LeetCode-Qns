@@ -821,6 +821,7 @@
 | [0799-champagne-tower](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0799-champagne-tower) |
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
+| [0808-soup-servings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0808-soup-servings) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -1091,6 +1092,7 @@
 | [0789-escape-the-ghosts](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0789-escape-the-ghosts) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
+| [0808-soup-servings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0808-soup-servings) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -2380,6 +2382,7 @@
 |  |
 | ------- |
 | [0470-implement-rand10-using-rand7](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0470-implement-rand10-using-rand7) |
+| [0808-soup-servings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0808-soup-servings) |
 ## Zero-Sum Game
 |  |
 | ------- |
