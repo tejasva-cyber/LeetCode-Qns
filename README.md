@@ -285,6 +285,7 @@
 | [0807-max-increase-to-keep-city-skyline](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0809-expressive-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0809-expressive-words) |
 | [0810-chalkboard-xor-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0810-chalkboard-xor-game) |
+| [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -407,6 +408,7 @@
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
 | [0804-unique-morse-code-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0804-unique-morse-code-words) |
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
+| [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -643,6 +645,7 @@
 | [0804-unique-morse-code-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0806-number-of-lines-to-write-string) |
 | [0809-expressive-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0809-expressive-words) |
+| [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -928,6 +931,7 @@
 | [0621-task-scheduler](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0767-reorganize-string) |
+| [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
