@@ -287,6 +287,7 @@
 | [0810-chalkboard-xor-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0810-chalkboard-xor-game) |
 | [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
 | [0812-largest-triangle-area](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0812-largest-triangle-area) |
+| [0813-largest-sum-of-averages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0813-largest-sum-of-averages) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -830,6 +831,7 @@
 | [0801-minimum-swaps-to-make-sequences-increasing](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0801-minimum-swaps-to-make-sequences-increasing) |
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0808-soup-servings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0808-soup-servings) |
+| [0813-largest-sum-of-averages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0813-largest-sum-of-averages) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -1158,6 +1160,7 @@
 | [0731-my-calendar-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0732-my-calendar-iii) |
 | [0798-smallest-rotation-with-highest-score](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0798-smallest-rotation-with-highest-score) |
+| [0813-largest-sum-of-averages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0813-largest-sum-of-averages) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
