@@ -650,6 +650,7 @@
 | [0806-number-of-lines-to-write-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0806-number-of-lines-to-write-string) |
 | [0809-expressive-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0809-expressive-words) |
 | [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
+| [0816-ambiguous-coordinates](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0816-ambiguous-coordinates) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -1926,6 +1927,7 @@
 | [0773-sliding-puzzle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0773-sliding-puzzle) |
 | [0784-letter-case-permutation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0784-letter-case-permutation) |
 | [0797-all-paths-from-source-to-target](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0797-all-paths-from-source-to-target) |
+| [0816-ambiguous-coordinates](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0816-ambiguous-coordinates) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -2198,6 +2200,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0204-count-primes) |
 | [0479-largest-palindrome-product](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0479-largest-palindrome-product) |
+| [0816-ambiguous-coordinates](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0816-ambiguous-coordinates) |
 ## Number Theory
 |  |
 | ------- |
