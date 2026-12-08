@@ -288,6 +288,7 @@
 | [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
 | [0812-largest-triangle-area](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0812-largest-triangle-area) |
 | [0813-largest-sum-of-averages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0813-largest-sum-of-averages) |
+| [0815-bus-routes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0815-bus-routes) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -411,6 +412,7 @@
 | [0804-unique-morse-code-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0804-unique-morse-code-words) |
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
+| [0815-bus-routes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0815-bus-routes) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -1664,6 +1666,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0802-find-eventual-safe-states) |
+| [0815-bus-routes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0815-bus-routes) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Graph Theory
 |  |
