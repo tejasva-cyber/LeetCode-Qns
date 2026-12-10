@@ -291,6 +291,7 @@
 | [0815-bus-routes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0815-bus-routes) |
 | [0817-linked-list-components](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0819-most-common-word) |
+| [0820-short-encoding-of-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0820-short-encoding-of-words) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -417,6 +418,7 @@
 | [0815-bus-routes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0815-bus-routes) |
 | [0817-linked-list-components](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0819-most-common-word) |
+| [0820-short-encoding-of-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0820-short-encoding-of-words) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -656,6 +658,7 @@
 | [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
 | [0816-ambiguous-coordinates](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0816-ambiguous-coordinates) |
 | [0819-most-common-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0819-most-common-word) |
+| [0820-short-encoding-of-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0820-short-encoding-of-words) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -1962,6 +1965,7 @@
 | [0720-longest-word-in-dictionary](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0720-longest-word-in-dictionary) |
 | [0745-prefix-and-suffix-search](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0745-prefix-and-suffix-search) |
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
+| [0820-short-encoding-of-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0820-short-encoding-of-words) |
 ## Algorithm X
 |  |
 | ------- |
