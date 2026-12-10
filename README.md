@@ -293,6 +293,7 @@
 | [0819-most-common-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0820-short-encoding-of-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0821-shortest-distance-to-a-character) |
+| [0822-card-flipping-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0822-card-flipping-game) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -420,6 +421,7 @@
 | [0817-linked-list-components](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0820-short-encoding-of-words) |
+| [0822-card-flipping-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0822-card-flipping-game) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
