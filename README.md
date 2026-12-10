@@ -289,6 +289,7 @@
 | [0812-largest-triangle-area](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0812-largest-triangle-area) |
 | [0813-largest-sum-of-averages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0813-largest-sum-of-averages) |
 | [0815-bus-routes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0815-bus-routes) |
+| [0817-linked-list-components](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0817-linked-list-components) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -413,6 +414,7 @@
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
 | [0815-bus-routes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0815-bus-routes) |
+| [0817-linked-list-components](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0817-linked-list-components) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -1312,6 +1314,7 @@
 | [0706-design-hashmap](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0707-design-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0725-split-linked-list-in-parts) |
+| [0817-linked-list-components](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0817-linked-list-components) |
 ## Design
 |  |
 | ------- |
