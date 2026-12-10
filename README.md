@@ -666,6 +666,7 @@
 | [0819-most-common-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0820-short-encoding-of-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0821-shortest-distance-to-a-character) |
+| [0824-goat-latin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0824-goat-latin) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
