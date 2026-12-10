@@ -837,6 +837,7 @@
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0808-soup-servings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0808-soup-servings) |
 | [0813-largest-sum-of-averages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0813-largest-sum-of-averages) |
+| [0818-race-car](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0818-race-car) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -2443,10 +2444,12 @@
 |  |
 | ------- |
 | [0773-sliding-puzzle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0773-sliding-puzzle) |
+| [0818-race-car](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0818-race-car) |
 ## A* Search
 |  |
 | ------- |
 | [0773-sliding-puzzle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0773-sliding-puzzle) |
+| [0818-race-car](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0818-race-car) |
 ## Graph Coloring
 |  |
 | ------- |
