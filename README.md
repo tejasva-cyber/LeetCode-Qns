@@ -294,6 +294,7 @@
 | [0820-short-encoding-of-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0820-short-encoding-of-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0821-shortest-distance-to-a-character) |
 | [0822-card-flipping-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0822-card-flipping-game) |
+| [0823-binary-trees-with-factors](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0823-binary-trees-with-factors) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -422,6 +423,7 @@
 | [0819-most-common-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0819-most-common-word) |
 | [0820-short-encoding-of-words](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0820-short-encoding-of-words) |
 | [0822-card-flipping-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0822-card-flipping-game) |
+| [0823-binary-trees-with-factors](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0823-binary-trees-with-factors) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -497,6 +499,7 @@
 | [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0791-custom-sort-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0791-custom-sort-string) |
 | [0792-number-of-matching-subsequences](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0792-number-of-matching-subsequences) |
+| [0823-binary-trees-with-factors](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0823-binary-trees-with-factors) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## String
@@ -849,6 +852,7 @@
 | [0808-soup-servings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0808-soup-servings) |
 | [0813-largest-sum-of-averages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0813-largest-sum-of-averages) |
 | [0818-race-car](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0818-race-car) |
+| [0823-binary-trees-with-factors](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0823-binary-trees-with-factors) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
