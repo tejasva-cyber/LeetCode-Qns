@@ -297,6 +297,7 @@
 | [0823-binary-trees-with-factors](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0823-binary-trees-with-factors) |
 | [0825-friends-of-appropriate-ages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
+| [0827-making-a-large-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0827-making-a-large-island) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -1540,6 +1541,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0802-find-eventual-safe-states) |
 | [0814-binary-tree-pruning](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0814-binary-tree-pruning) |
+| [0827-making-a-large-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0827-making-a-large-island) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -1697,6 +1699,7 @@
 | [0797-all-paths-from-source-to-target](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0802-find-eventual-safe-states) |
 | [0815-bus-routes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0815-bus-routes) |
+| [0827-making-a-large-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0827-making-a-large-island) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Graph Theory
 |  |
@@ -1749,6 +1752,7 @@
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0785-is-graph-bipartite) |
 | [0803-bricks-falling-when-hit](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0803-bricks-falling-when-hit) |
+| [0827-making-a-large-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0827-making-a-large-island) |
 ## Matrix
 |  |
 | ------- |
@@ -1792,6 +1796,7 @@
 | [0794-valid-tic-tac-toe-state](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0794-valid-tic-tac-toe-state) |
 | [0803-bricks-falling-when-hit](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0803-bricks-falling-when-hit) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0807-max-increase-to-keep-city-skyline) |
+| [0827-making-a-large-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0827-making-a-large-island) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Quicksort
 |  |
