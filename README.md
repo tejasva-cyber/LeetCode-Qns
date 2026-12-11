@@ -1140,6 +1140,7 @@
 | [0808-soup-servings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0808-soup-servings) |
 | [0810-chalkboard-xor-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0810-chalkboard-xor-game) |
 | [0812-largest-triangle-area](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0812-largest-triangle-area) |
+| [0829-consecutive-numbers-sum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0829-consecutive-numbers-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -2240,6 +2241,7 @@
 | [0204-count-primes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0204-count-primes) |
 | [0479-largest-palindrome-product](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0479-largest-palindrome-product) |
 | [0816-ambiguous-coordinates](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0816-ambiguous-coordinates) |
+| [0829-consecutive-numbers-sum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0829-consecutive-numbers-sum) |
 ## Number Theory
 |  |
 | ------- |
