@@ -299,6 +299,7 @@
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
 | [0827-making-a-large-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0827-making-a-large-island) |
 | [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
+| [0833-find-and-replace-in-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0833-find-and-replace-in-string) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -429,6 +430,7 @@
 | [0822-card-flipping-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0822-card-flipping-game) |
 | [0823-binary-trees-with-factors](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0823-binary-trees-with-factors) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
+| [0833-find-and-replace-in-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0833-find-and-replace-in-string) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -507,6 +509,7 @@
 | [0823-binary-trees-with-factors](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0823-binary-trees-with-factors) |
 | [0825-friends-of-appropriate-ages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
+| [0833-find-and-replace-in-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0833-find-and-replace-in-string) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## String
@@ -677,6 +680,7 @@
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0830-positions-of-large-groups](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0830-positions-of-large-groups) |
 | [0831-masking-personal-information](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0831-masking-personal-information) |
+| [0833-find-and-replace-in-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0833-find-and-replace-in-string) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
