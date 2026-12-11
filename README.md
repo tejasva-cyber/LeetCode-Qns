@@ -298,6 +298,7 @@
 | [0825-friends-of-appropriate-ages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
 | [0827-making-a-large-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0827-making-a-large-island) |
+| [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -747,6 +748,7 @@
 | [0821-shortest-distance-to-a-character](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0821-shortest-distance-to-a-character) |
 | [0825-friends-of-appropriate-ages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
+| [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1021,6 +1023,7 @@
 | [0784-letter-case-permutation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0784-letter-case-permutation) |
 | [0805-split-array-with-same-average](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0805-split-array-with-same-average) |
 | [0810-chalkboard-xor-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0810-chalkboard-xor-game) |
+| [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
 ## Math
 |  |
 | ------- |
@@ -1803,6 +1806,7 @@
 | [0803-bricks-falling-when-hit](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0803-bricks-falling-when-hit) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0827-making-a-large-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0827-making-a-large-island) |
+| [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Quicksort
 |  |
@@ -2110,6 +2114,7 @@
 | [0682-baseball-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0735-asteroid-collision) |
 | [0749-contain-virus](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0749-contain-virus) |
+| [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
 ## Queue
 |  |
 | ------- |
