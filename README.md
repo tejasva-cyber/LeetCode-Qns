@@ -302,6 +302,7 @@
 | [0833-find-and-replace-in-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0833-find-and-replace-in-string) |
 | [0835-image-overlap](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0835-image-overlap) |
 | [0839-similar-string-groups](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0839-similar-string-groups) |
+| [0840-magic-squares-in-grid](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0840-magic-squares-in-grid) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -434,6 +435,7 @@
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0833-find-and-replace-in-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0833-find-and-replace-in-string) |
 | [0839-similar-string-groups](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0839-similar-string-groups) |
+| [0840-magic-squares-in-grid](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0840-magic-squares-in-grid) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -1161,6 +1163,7 @@
 | [0829-consecutive-numbers-sum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0829-consecutive-numbers-sum) |
 | [0836-rectangle-overlap](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0836-rectangle-overlap) |
 | [0837-new-21-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0837-new-21-game) |
+| [0840-magic-squares-in-grid](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0840-magic-squares-in-grid) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -1830,6 +1833,7 @@
 | [0827-making-a-large-island](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0827-making-a-large-island) |
 | [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0835-image-overlap) |
+| [0840-magic-squares-in-grid](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0840-magic-squares-in-grid) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Quicksort
 |  |
