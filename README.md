@@ -688,6 +688,7 @@
 | [0833-find-and-replace-in-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0833-find-and-replace-in-string) |
 | [0838-push-dominoes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0838-push-dominoes) |
 | [0839-similar-string-groups](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0839-similar-string-groups) |
+| [0842-split-array-into-fibonacci-sequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -2004,6 +2005,7 @@
 | [0784-letter-case-permutation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0784-letter-case-permutation) |
 | [0797-all-paths-from-source-to-target](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0797-all-paths-from-source-to-target) |
 | [0816-ambiguous-coordinates](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0816-ambiguous-coordinates) |
+| [0842-split-array-into-fibonacci-sequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0842-split-array-into-fibonacci-sequence) |
 ## Doubly-Linked List
 |  |
 | ------- |
