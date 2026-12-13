@@ -691,6 +691,7 @@
 | [0839-similar-string-groups](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0839-similar-string-groups) |
 | [0842-split-array-into-fibonacci-sequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0842-split-array-into-fibonacci-sequence) |
 | [0843-guess-the-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0843-guess-the-word) |
+| [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -764,6 +765,7 @@
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
 | [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
 | [0838-push-dominoes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0838-push-dominoes) |
+| [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -936,6 +938,7 @@
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0769-max-chunks-to-make-sorted) |
 | [0770-basic-calculator-iv](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0770-basic-calculator-iv) |
+| [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 ## Bracket Sequences
 |  |
@@ -2151,6 +2154,7 @@
 | [0735-asteroid-collision](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0735-asteroid-collision) |
 | [0749-contain-virus](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0749-contain-virus) |
 | [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 ## Queue
 |  |
 | ------- |
