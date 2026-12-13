@@ -304,6 +304,7 @@
 | [0839-similar-string-groups](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0839-similar-string-groups) |
 | [0840-magic-squares-in-grid](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0840-magic-squares-in-grid) |
 | [0843-guess-the-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0843-guess-the-word) |
+| [0845-longest-mountain-in-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0845-longest-mountain-in-array) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -766,6 +767,7 @@
 | [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
 | [0838-push-dominoes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0838-push-dominoes) |
 | [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
+| [0845-longest-mountain-in-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0845-longest-mountain-in-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -888,6 +890,7 @@
 | [0834-sum-of-distances-in-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0834-sum-of-distances-in-tree) |
 | [0837-new-21-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0837-new-21-game) |
 | [0838-push-dominoes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0838-push-dominoes) |
+| [0845-longest-mountain-in-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0845-longest-mountain-in-array) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -2289,6 +2292,7 @@
 | [0479-largest-palindrome-product](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0479-largest-palindrome-product) |
 | [0816-ambiguous-coordinates](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0816-ambiguous-coordinates) |
 | [0829-consecutive-numbers-sum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0829-consecutive-numbers-sum) |
+| [0845-longest-mountain-in-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0845-longest-mountain-in-array) |
 ## Number Theory
 |  |
 | ------- |
