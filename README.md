@@ -307,6 +307,7 @@
 | [0845-longest-mountain-in-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0845-longest-mountain-in-array) |
 | [0846-hand-of-straights](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0846-hand-of-straights) |
 | [0848-shifting-letters](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0848-shifting-letters) |
+| [0849-maximize-distance-to-closest-person](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0849-maximize-distance-to-closest-person) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
