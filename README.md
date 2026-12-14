@@ -308,6 +308,7 @@
 | [0846-hand-of-straights](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0846-hand-of-straights) |
 | [0848-shifting-letters](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0848-shifting-letters) |
 | [0849-maximize-distance-to-closest-person](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0849-maximize-distance-to-closest-person) |
+| [0850-rectangle-area-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0850-rectangle-area-ii) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
@@ -2348,11 +2349,13 @@
 | [0729-my-calendar-i](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0732-my-calendar-iii) |
+| [0850-rectangle-area-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0850-rectangle-area-ii) |
 ## Sweep Line
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0218-the-skyline-problem) |
 | [0391-perfect-rectangle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0391-perfect-rectangle) |
+| [0850-rectangle-area-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0850-rectangle-area-ii) |
 ## Ordered Set
 |  |
 | ------- |
@@ -2370,6 +2373,7 @@
 | [0729-my-calendar-i](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0729-my-calendar-i) |
 | [0731-my-calendar-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0732-my-calendar-iii) |
+| [0850-rectangle-area-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0850-rectangle-area-ii) |
 ## Binary Lifting
 |  |
 | ------- |
