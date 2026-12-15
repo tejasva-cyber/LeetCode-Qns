@@ -704,6 +704,7 @@
 | [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 | [0848-shifting-letters](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0848-shifting-letters) |
 | [0854-k-similar-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0854-k-similar-strings) |
+| [0856-score-of-parentheses](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0856-score-of-parentheses) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -955,6 +956,7 @@
 | [0770-basic-calculator-iv](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0770-basic-calculator-iv) |
 | [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
+| [0856-score-of-parentheses](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0856-score-of-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -963,6 +965,7 @@
 | [0032-longest-valid-parentheses](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0032-longest-valid-parentheses) |
 | [0241-different-ways-to-add-parentheses](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0241-different-ways-to-add-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0678-valid-parenthesis-string) |
+| [0856-score-of-parentheses](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0856-score-of-parentheses) |
 ## Divide and Conquer
 |  |
 | ------- |
