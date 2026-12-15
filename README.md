@@ -445,6 +445,7 @@
 | [0839-similar-string-groups](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0839-similar-string-groups) |
 | [0840-magic-squares-in-grid](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0840-magic-squares-in-grid) |
 | [0846-hand-of-straights](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0846-hand-of-straights) |
+| [0854-k-similar-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0854-k-similar-strings) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -702,6 +703,7 @@
 | [0843-guess-the-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0843-guess-the-word) |
 | [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 | [0848-shifting-letters](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0848-shifting-letters) |
+| [0854-k-similar-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0854-k-similar-strings) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -1759,6 +1761,7 @@
 | [0839-similar-string-groups](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0839-similar-string-groups) |
 | [0841-keys-and-rooms](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0841-keys-and-rooms) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [0854-k-similar-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0854-k-similar-strings) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Graph Theory
 |  |
