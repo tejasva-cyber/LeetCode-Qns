@@ -447,6 +447,7 @@
 | [0840-magic-squares-in-grid](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0840-magic-squares-in-grid) |
 | [0846-hand-of-straights](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0846-hand-of-straights) |
 | [0854-k-similar-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0854-k-similar-strings) |
+| [0859-buddy-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0859-buddy-strings) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -707,6 +708,7 @@
 | [0848-shifting-letters](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0848-shifting-letters) |
 | [0854-k-similar-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0854-k-similar-strings) |
 | [0856-score-of-parentheses](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0856-score-of-parentheses) |
+| [0859-buddy-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0859-buddy-strings) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
