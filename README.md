@@ -1192,6 +1192,7 @@
 | [0837-new-21-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0837-new-21-game) |
 | [0840-magic-squares-in-grid](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0840-magic-squares-in-grid) |
 | [0843-guess-the-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0843-guess-the-word) |
+| [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -1966,6 +1967,7 @@
 | [0593-valid-square](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0593-valid-square) |
 | [0812-largest-triangle-area](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0836-rectangle-overlap) |
+| [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## K-D Tree
 |  |
@@ -2253,6 +2255,7 @@
 | [0365-water-and-jug-problem](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0365-water-and-jug-problem) |
 | [0592-fraction-addition-and-subtraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0592-fraction-addition-and-subtraction) |
 | [0780-reaching-points](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0780-reaching-points) |
+| [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
 ## Radix Sort
 |  |
 | ------- |
@@ -2330,6 +2333,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0258-add-digits) |
+| [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
 ## Primality Test
 |  |
 | ------- |
@@ -2608,4 +2612,8 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0852-peak-index-in-a-mountain-array) |
+## Least Common Multiple
+|  |
+| ------- |
+| [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
 <!---LeetCode Topics End-->
