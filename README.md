@@ -312,6 +312,7 @@
 | [0851-loud-and-rich](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0851-loud-and-rich) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
+| [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -527,6 +528,7 @@
 | [0833-find-and-replace-in-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0833-find-and-replace-in-string) |
 | [0846-hand-of-straights](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
+| [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## String
 |  |
@@ -1279,6 +1281,7 @@
 | [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0855-exam-room](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0855-exam-room) |
+| [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
@@ -1932,6 +1935,7 @@
 | [0807-max-increase-to-keep-city-skyline](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0807-max-increase-to-keep-city-skyline) |
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
 | [0846-hand-of-straights](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0846-hand-of-straights) |
+| [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
 ## Monotonic Stack
 |  |
 | ------- |
