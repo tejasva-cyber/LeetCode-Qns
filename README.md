@@ -1275,6 +1275,7 @@
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0855-exam-room](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0855-exam-room) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
@@ -1431,6 +1432,7 @@
 | [0731-my-calendar-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0732-my-calendar-iii) |
 | [0745-prefix-and-suffix-search](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0745-prefix-and-suffix-search) |
+| [0855-exam-room](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0855-exam-room) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Tree
 |  |
@@ -2384,6 +2386,7 @@
 | [0731-my-calendar-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0732-my-calendar-iii) |
 | [0850-rectangle-area-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0850-rectangle-area-ii) |
+| [0855-exam-room](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0855-exam-room) |
 ## Binary Lifting
 |  |
 | ------- |
