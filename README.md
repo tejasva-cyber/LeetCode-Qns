@@ -453,6 +453,7 @@
 | [0854-k-similar-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0854-k-similar-strings) |
 | [0859-buddy-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0859-buddy-strings) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -1527,6 +1528,7 @@
 | [0814-binary-tree-pruning](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0814-binary-tree-pruning) |
 | [0834-sum-of-distances-in-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0834-sum-of-distances-in-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -1624,6 +1626,7 @@
 | [0841-keys-and-rooms](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0841-keys-and-rooms) |
 | [0851-loud-and-rich](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0851-loud-and-rich) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -1712,6 +1715,7 @@
 | [0783-minimum-distance-between-bst-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0814-binary-tree-pruning) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -1789,6 +1793,7 @@
 | [0854-k-similar-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0854-k-similar-strings) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0864-shortest-path-to-get-all-keys) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Graph Theory
 |  |
@@ -2426,10 +2431,12 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Lowest Common Ancestor
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Counting Sort
 |  |
 | ------- |
@@ -2486,6 +2493,7 @@
 | [0563-binary-tree-tilt](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0563-binary-tree-tilt) |
 | [0687-longest-univalue-path](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0687-longest-univalue-path) |
 | [0834-sum-of-distances-in-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0834-sum-of-distances-in-tree) |
+| [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 ## Data Stream
 |  |
 | ------- |
