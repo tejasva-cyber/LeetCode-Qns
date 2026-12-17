@@ -315,6 +315,7 @@
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0860-lemonade-change](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0861-score-after-flipping-matrix) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -1232,6 +1233,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0713-subarray-product-less-than-k) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0837-new-21-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0837-new-21-game) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -1254,6 +1256,7 @@
 | [0798-smallest-rotation-with-highest-score](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0798-smallest-rotation-with-highest-score) |
 | [0813-largest-sum-of-averages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0813-largest-sum-of-averages) |
 | [0848-shifting-letters](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0848-shifting-letters) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -1288,6 +1291,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0855-exam-room](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0855-exam-room) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
@@ -1365,6 +1369,7 @@
 | [0825-friends-of-appropriate-ages](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0825-friends-of-appropriate-ages) |
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Linked List
 |  |
@@ -2211,10 +2216,12 @@
 | [0622-design-circular-queue](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0641-design-circular-deque) |
 | [0649-dota2-senate](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0649-dota2-senate) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Monotonic Queue
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0239-sliding-window-maximum) |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## String Matching
 |  |
 | ------- |
