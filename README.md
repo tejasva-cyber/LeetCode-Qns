@@ -313,6 +313,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0860-lemonade-change](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0860-lemonade-change) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -1939,6 +1940,7 @@
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
 | [0846-hand-of-straights](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0846-hand-of-straights) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0860-lemonade-change](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0860-lemonade-change) |
 ## Monotonic Stack
 |  |
 | ------- |
