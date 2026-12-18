@@ -455,6 +455,7 @@
 | [0859-buddy-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0859-buddy-strings) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0869-reordered-power-of-2](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0869-reordered-power-of-2) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Sorting
 |  |
@@ -537,6 +538,7 @@
 | [0846-hand-of-straights](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0846-hand-of-straights) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
+| [0869-reordered-power-of-2](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0869-reordered-power-of-2) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## String
 |  |
@@ -1022,6 +1024,7 @@
 | [0767-reorganize-string](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0767-reorganize-string) |
 | [0811-subdomain-visit-count](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0811-subdomain-visit-count) |
 | [0819-most-common-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0819-most-common-word) |
+| [0869-reordered-power-of-2](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0869-reordered-power-of-2) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -1206,6 +1209,7 @@
 | [0843-guess-the-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0843-guess-the-word) |
 | [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
 | [0866-prime-palindrome](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0866-prime-palindrome) |
+| [0869-reordered-power-of-2](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0869-reordered-power-of-2) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -2362,6 +2366,7 @@
 | [0816-ambiguous-coordinates](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0816-ambiguous-coordinates) |
 | [0829-consecutive-numbers-sum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0829-consecutive-numbers-sum) |
 | [0845-longest-mountain-in-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0845-longest-mountain-in-array) |
+| [0869-reordered-power-of-2](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0869-reordered-power-of-2) |
 ## Number Theory
 |  |
 | ------- |
