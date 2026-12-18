@@ -1203,6 +1203,7 @@
 | [0840-magic-squares-in-grid](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0840-magic-squares-in-grid) |
 | [0843-guess-the-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0843-guess-the-word) |
 | [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
+| [0866-prime-palindrome](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0866-prime-palindrome) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -2363,11 +2364,13 @@
 | [0204-count-primes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0258-add-digits) |
 | [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
+| [0866-prime-palindrome](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0866-prime-palindrome) |
 ## Primality Test
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0204-count-primes) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+| [0866-prime-palindrome](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0866-prime-palindrome) |
 ## Sieve Theory
 |  |
 | ------- |
