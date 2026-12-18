@@ -1542,6 +1542,7 @@
 | [0834-sum-of-distances-in-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0834-sum-of-distances-in-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0872-leaf-similar-trees](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0872-leaf-similar-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -1640,6 +1641,7 @@
 | [0851-loud-and-rich](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0851-loud-and-rich) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0872-leaf-similar-trees](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0872-leaf-similar-trees) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -1729,6 +1731,7 @@
 | [0814-binary-tree-pruning](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0814-binary-tree-pruning) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
+| [0872-leaf-similar-trees](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0872-leaf-similar-trees) |
 ## Breadth-First Search
 |  |
 | ------- |
