@@ -318,6 +318,7 @@
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0867-transpose-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0867-transpose-matrix) |
+| [0870-advantage-shuffle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0870-advantage-shuffle) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -539,6 +540,7 @@
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0869-reordered-power-of-2](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0869-reordered-power-of-2) |
+| [0870-advantage-shuffle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0870-advantage-shuffle) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## String
 |  |
@@ -793,6 +795,7 @@
 | [0838-push-dominoes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0838-push-dominoes) |
 | [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 | [0845-longest-mountain-in-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0845-longest-mountain-in-array) |
+| [0870-advantage-shuffle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0870-advantage-shuffle) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1972,6 +1975,7 @@
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0860-lemonade-change](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0861-score-after-flipping-matrix) |
+| [0870-advantage-shuffle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0870-advantage-shuffle) |
 ## Monotonic Stack
 |  |
 | ------- |
