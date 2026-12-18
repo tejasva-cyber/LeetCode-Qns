@@ -319,6 +319,7 @@
 | [0864-shortest-path-to-get-all-keys](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0867-transpose-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0867-transpose-matrix) |
 | [0870-advantage-shuffle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0870-advantage-shuffle) |
+| [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -920,6 +921,7 @@
 | [0838-push-dominoes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0838-push-dominoes) |
 | [0845-longest-mountain-in-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0845-longest-mountain-in-array) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0847-shortest-path-visiting-all-nodes) |
+| [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -1306,6 +1308,7 @@
 | [0855-exam-room](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0855-exam-room) |
 | [0857-minimum-cost-to-hire-k-workers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0857-minimum-cost-to-hire-k-workers) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Bucket Sort
 |  |
@@ -1976,6 +1979,7 @@
 | [0860-lemonade-change](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0860-lemonade-change) |
 | [0861-score-after-flipping-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0861-score-after-flipping-matrix) |
 | [0870-advantage-shuffle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0870-advantage-shuffle) |
+| [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
 ## Monotonic Stack
 |  |
 | ------- |
