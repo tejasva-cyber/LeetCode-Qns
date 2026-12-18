@@ -1077,6 +1077,7 @@
 | [0847-shortest-path-visiting-all-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0861-score-after-flipping-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0861-score-after-flipping-matrix) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0864-shortest-path-to-get-all-keys) |
+| [0868-binary-gap](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0868-binary-gap) |
 ## Math
 |  |
 | ------- |
