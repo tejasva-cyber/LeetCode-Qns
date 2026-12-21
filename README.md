@@ -1220,6 +1220,7 @@
 | [0866-prime-palindrome](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0866-prime-palindrome) |
 | [0869-reordered-power-of-2](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0869-reordered-power-of-2) |
 | [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
+| [0878-nth-magical-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0878-nth-magical-number) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -1393,6 +1394,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0875-koko-eating-bananas](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0875-koko-eating-bananas) |
+| [0878-nth-magical-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0878-nth-magical-number) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Linked List
 |  |
@@ -2681,4 +2683,9 @@
 |  |
 | ------- |
 | [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
+| [0878-nth-magical-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0878-nth-magical-number) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [0878-nth-magical-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0878-nth-magical-number) |
 <!---LeetCode Topics End-->
