@@ -325,6 +325,7 @@
 | [0879-profitable-schemes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0879-profitable-schemes) |
 | [0881-boats-to-save-people](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0881-boats-to-save-people) |
 | [0883-projection-area-of-3d-shapes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0883-projection-area-of-3d-shapes) |
+| [0885-spiral-matrix-iii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0885-spiral-matrix-iii) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -1944,6 +1945,7 @@
 | [0864-shortest-path-to-get-all-keys](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0867-transpose-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0883-projection-area-of-3d-shapes) |
+| [0885-spiral-matrix-iii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0885-spiral-matrix-iii) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Quicksort
 |  |
@@ -2269,6 +2271,7 @@
 | [0832-flipping-an-image](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0867-transpose-matrix) |
+| [0885-spiral-matrix-iii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0885-spiral-matrix-iii) |
 ## Queue
 |  |
 | ------- |
