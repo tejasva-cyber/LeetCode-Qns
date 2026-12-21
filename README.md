@@ -320,6 +320,7 @@
 | [0867-transpose-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0867-transpose-matrix) |
 | [0870-advantage-shuffle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0870-advantage-shuffle) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
+| [0875-koko-eating-bananas](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -1387,6 +1388,7 @@
 | [0826-most-profit-assigning-work](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0826-most-profit-assigning-work) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0875-koko-eating-bananas](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Linked List
 |  |
