@@ -724,6 +724,7 @@
 | [0854-k-similar-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0854-k-similar-strings) |
 | [0856-score-of-parentheses](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0856-score-of-parentheses) |
 | [0859-buddy-strings](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0859-buddy-strings) |
+| [0880-decoded-string-at-index](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0880-decoded-string-at-index) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Two Pointers
@@ -981,6 +982,7 @@
 | [0844-backspace-string-compare](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0844-backspace-string-compare) |
 | [0853-car-fleet](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0853-car-fleet) |
 | [0856-score-of-parentheses](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0856-score-of-parentheses) |
+| [0880-decoded-string-at-index](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0880-decoded-string-at-index) |
 ## Bracket Sequences
 |  |
 | ------- |
