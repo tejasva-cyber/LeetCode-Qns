@@ -322,6 +322,7 @@
 | [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0875-koko-eating-bananas](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
+| [0879-profitable-schemes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0879-profitable-schemes) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -926,6 +927,7 @@
 | [0847-shortest-path-visiting-all-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
+| [0879-profitable-schemes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0879-profitable-schemes) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -2168,6 +2170,7 @@
 | [0494-target-sum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0518-coin-change-ii) |
 | [0638-shopping-offers](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0638-shopping-offers) |
+| [0879-profitable-schemes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0879-profitable-schemes) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -2191,6 +2194,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0494-target-sum) |
+| [0879-profitable-schemes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0879-profitable-schemes) |
 ## Shortest Path
 |  |
 | ------- |
