@@ -321,6 +321,7 @@
 | [0870-advantage-shuffle](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0870-advantage-shuffle) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0875-koko-eating-bananas](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0875-koko-eating-bananas) |
+| [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -924,6 +925,7 @@
 | [0845-longest-mountain-in-array](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0845-longest-mountain-in-array) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
+| [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -1217,6 +1219,7 @@
 | [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
 | [0866-prime-palindrome](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0866-prime-palindrome) |
 | [0869-reordered-power-of-2](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0869-reordered-power-of-2) |
+| [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -2549,6 +2552,7 @@
 | [0486-predict-the-winner](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0486-predict-the-winner) |
 | [0778-swim-in-rising-water](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0778-swim-in-rising-water) |
 | [0843-guess-the-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0843-guess-the-word) |
+| [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 ## Game Theory
 |  |
 | ------- |
@@ -2557,6 +2561,7 @@
 | [0486-predict-the-winner](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0486-predict-the-winner) |
 | [0810-chalkboard-xor-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0810-chalkboard-xor-game) |
 | [0843-guess-the-word](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0843-guess-the-word) |
+| [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 ## Randomized
 |  |
 | ------- |
@@ -2612,6 +2617,7 @@
 | ------- |
 | [0486-predict-the-winner](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0486-predict-the-winner) |
 | [0810-chalkboard-xor-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0810-chalkboard-xor-game) |
+| [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 ## Convex Hull
 |  |
 | ------- |
