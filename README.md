@@ -324,6 +324,7 @@
 | [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0879-profitable-schemes) |
 | [0881-boats-to-save-people](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0881-boats-to-save-people) |
+| [0883-projection-area-of-3d-shapes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0883-projection-area-of-3d-shapes) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Hash Table
@@ -1228,6 +1229,7 @@
 | [0869-reordered-power-of-2](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0869-reordered-power-of-2) |
 | [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0878-nth-magical-number) |
+| [0883-projection-area-of-3d-shapes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0883-projection-area-of-3d-shapes) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -1938,6 +1940,7 @@
 | [0861-score-after-flipping-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0861-score-after-flipping-matrix) |
 | [0864-shortest-path-to-get-all-keys](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0864-shortest-path-to-get-all-keys) |
 | [0867-transpose-matrix](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0867-transpose-matrix) |
+| [0883-projection-area-of-3d-shapes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0883-projection-area-of-3d-shapes) |
 | [0994-rotting-oranges](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0994-rotting-oranges) |
 ## Quicksort
 |  |
@@ -2033,6 +2036,7 @@
 | [0812-largest-triangle-area](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0836-rectangle-overlap) |
 | [0858-mirror-reflection](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0858-mirror-reflection) |
+| [0883-projection-area-of-3d-shapes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0883-projection-area-of-3d-shapes) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## K-D Tree
 |  |
