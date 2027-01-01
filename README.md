@@ -936,6 +936,7 @@
 | [0871-minimum-number-of-refueling-stops](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 | [0879-profitable-schemes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0879-profitable-schemes) |
+| [0887-super-egg-drop](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0887-super-egg-drop) |
 | [1143-longest-common-subsequence](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/1143-longest-common-subsequence) |
 ## Stack
 |  |
@@ -1234,6 +1235,7 @@
 | [0877-stone-game](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0877-stone-game) |
 | [0878-nth-magical-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0878-nth-magical-number) |
 | [0883-projection-area-of-3d-shapes](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0883-projection-area-of-3d-shapes) |
+| [0887-super-egg-drop](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0887-super-egg-drop) |
 | [0973-k-closest-points-to-origin](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0973-k-closest-points-to-origin) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -1409,6 +1411,7 @@
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0875-koko-eating-bananas](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0875-koko-eating-bananas) |
 | [0878-nth-magical-number](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0878-nth-magical-number) |
+| [0887-super-egg-drop](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0887-super-egg-drop) |
 | [0981-time-based-key-value-store](https://github.com/tejasva-cyber/LeetCode-Qns/tree/master/0981-time-based-key-value-store) |
 ## Linked List
 |  |
